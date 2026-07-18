@@ -1,2 +1,4 @@
 title: Web-based Application
 description: Software that runs in a web browser over a network without local installation.
+theme: jekyll-theme-cayman
+show_downloads: false
